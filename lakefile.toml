@@ -1,0 +1,22 @@
+name = "memory-without-moving"
+defaultTargets = ["FirstTen", "Controls"]
+
+# The checkers. Precompiled, so that native_decide runs them as machine code.
+[[lean_lib]]
+name = "Allocator"
+precompileModules = true
+
+# Terms 1 to 10 of both sequences (the default build).
+[[lean_lib]]
+name = "FirstTen"
+
+# Altered certificates and wrong claims that the checkers must reject.
+[[lean_lib]]
+name = "Controls"
+
+# All terms. Run scripts/unpack.sh first.
+[[lean_lib]]
+name = "A404022"
+
+[[lean_lib]]
+name = "A404023"

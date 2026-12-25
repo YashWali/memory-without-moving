@@ -1,0 +1,11 @@
+.lake/
+*.log
+# unpacked by scripts/unpack.sh
+certs/*/n11_*.lose
+certs/*/n11_*.win
+certs/*/n12_*.lose
+certs/*/n12_*.win
+certs/*/n13_*.lose
+certs/*/n13_*.win
+certs/*/n14_*.lose
+certs/*/n14_*.win
