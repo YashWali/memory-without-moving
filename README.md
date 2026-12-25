@@ -24,7 +24,7 @@ A search program found two certificates for each term. They are in `certs/`.
 - The `.win` file is a set of boards for a(n) cells. An allocator that stays inside the set never fails.
 - The `.lose` file is a strategy for a(n) - 1 cells. It forces a failure whatever the allocator does.
 
-[Allocator/Checker.lean](Allocator/Checker.lean) has a checker for each kind, and a proof that a certificate it accepts means what it claims. The search program isn't in this repo, and the proofs don't rely on it. A wrong certificate would be rejected. [Controls.lean](Controls.lean) tests that with altered certificates and wrong claims.
+[Allocator/Checker.lean](Allocator/Checker.lean) has a checker for each kind, and a proof that a certificate it accepts means what it claims. The search program isn't in this repo. Neither is the separate C checker that the OEIS comments mention. The proofs don't rely on either of them. A wrong certificate would be rejected. [Controls.lean](Controls.lean) tests that with altered certificates and wrong claims.
 
 ## What you have to trust
 
@@ -42,7 +42,7 @@ scripts/unpack.sh             # unpacks the larger certificates
 lake build A404022 A404023    # all terms
 ```
 
-On my Mac (Apple M1 Pro, 16 GB) the first command takes about 40 seconds. All terms took 36 minutes with six jobs at a time (`LEAN_NUM_THREADS=6`) and used up to 4.6 GB of memory. The unpacked certificates need about 770 MB of disk. Term 13 of A404023 is the slowest. Its four parts took 26 minutes each.
+On my Mac (Apple M1 Pro, 16 GB) the first command takes about 40 seconds. All terms took 36 minutes with six jobs at a time (`LEAN_NUM_THREADS=6`) and used up to 4.6 GB of memory. The repo is a download of about 110 MB, and the unpacked certificates need another 770 MB of disk. Lean itself takes about 3 GB. Term 13 of A404023 is the slowest. Its four parts took 26 minutes each.
 
 ## License
 
